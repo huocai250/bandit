@@ -103,3 +103,8 @@ info = {"password": "12345"}
 
 # ... but not:
 info = {"password": password}
+
+# Possible hardcoded password: 'blerg'
+# Severity: Low   Confidence: Medium
+async def doLoginAsync(password="blerg"):
+    pass
